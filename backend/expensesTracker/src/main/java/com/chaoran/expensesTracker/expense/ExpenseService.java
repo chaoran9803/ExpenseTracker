@@ -11,4 +11,16 @@ public class ExpenseService {
             new ExpenseResponse(1L, 20.00, "Bestbuy", Category.SHOPPING, PaymentMethod.CARD, "this is a gift", LocalDate.of(2026,8,18))
         );
     }
+
+    public ExpenseResponse create(ExpenseRequest request){
+        return new ExpenseResponse(
+            99L,
+            request.amount(),
+            request.merchant(),
+            request.category(),
+            request.paymentMethod(),
+            request.note(),
+            request.date()
+        );
+    }
 }
