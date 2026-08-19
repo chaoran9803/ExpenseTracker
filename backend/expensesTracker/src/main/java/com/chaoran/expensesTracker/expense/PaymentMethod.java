@@ -1,5 +1,5 @@
 package com.chaoran.expensesTracker.expense;
 
 public enum PaymentMethod {
-    MASTERCARD, VISA, DEBIT, CASH, ONLINE_BILL
+    CARD, CASH, BANK_TRANSFER
 }

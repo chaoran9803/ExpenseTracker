@@ -15,7 +15,8 @@ public class ExpenseController {
     @GetMapping
     public List<ExpenseResponse> getAllExpenses(){
         return List.of(
-            new ExpenseResponse(1L, 20.00, "Bestbuy", Category.SHOPPING, PaymentMethod.MASTERCARD, "this is a gift", LocalDate.of(2026,8,18))
+            new ExpenseResponse(1L, 20.00, "Bestbuy", Category.SHOPPING, PaymentMethod.CARD, "this is a gift", LocalDate.of(2026,8,18))
         );
     }
+
 }
