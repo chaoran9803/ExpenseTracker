@@ -1,5 +1,4 @@
 package com.chaoran.expensesTracker.expense;
-import java.math.BigDecimal;
 
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
@@ -9,7 +8,7 @@ import java.time.LocalDate;
 public record ExpenseRequest(
     @NotNull(message = "Amount is required")
     @Positive(message = "Amount must be positive")
-    BigDecimal amount,
+    double amount,
 
     @NotBlank(message = "Merchant is required")
     String merchant,
